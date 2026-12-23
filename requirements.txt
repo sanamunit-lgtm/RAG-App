@@ -1,0 +1,8 @@
+streamlit>=1.42,<2
+pypdf>=5.3,<7
+fastembed>=0.7,<1
+faiss-cpu>=1.10,<2
+numpy>=1.26,<3
+groq>=0.25,<2
+huggingface-hub>=0.28,<2
+tokenizers>=0.20,<1
